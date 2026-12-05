@@ -1,0 +1,8 @@
+ECDICT by skywind3000 and contributors
+https://github.com/skywind3000/ECDICT
+
+Source CSV revision: 9c46923fb81a2eb6c264a3a1689562ea7bc56b6a
+https://github.com/skywind3000/ECDICT/blob/9c46923fb81a2eb6c264a3a1689562ea7bc56b6a/ecdict.csv
+
+Lists use ECDICT's cet4, cet6, and ky tags and are ordered by corpus rank.
+The MIT license is included in ECDICT-LICENSE.txt.

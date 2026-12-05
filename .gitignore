@@ -1,0 +1,15 @@
+.gradle/
+.idea/
+**/build/
+*.iml
+local.properties
+
+.env
+.env.*
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pem
+/docs/点词-*.md

@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'cn.wordedge.app'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'cn.wordedge.app'
+        minSdk 30
+        targetSdk 35
+        versionCode 10
+        versionName '0.8.0'
+        testInstrumentationRunner 'cn.wordedge.app.StorageChecks'
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.mlkit:text-recognition:16.0.1'
+    implementation 'io.github.open-spaced-repetition:fsrs:1.0.0'
+    testImplementation 'junit:junit:4.13.2'
+}
+
+android.packaging.resources {
+    merges += ['META-INF/LICENSE', 'META-INF/NOTICE']
+}

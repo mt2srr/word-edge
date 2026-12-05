@@ -1,0 +1,54 @@
+{
+  "catalog": "ac90f81ca3f129cb",
+  "checkedAt": "2026-11-12T16:25:50+00:00",
+  "books": {
+    "cet4": {
+      "total": 3846,
+      "matched": 3672,
+      "us": 3023,
+      "gb": 1010,
+      "en": 344,
+      "missing": 51,
+      "pending": 123,
+      "uniqueFiles": 4410,
+      "bytes": 147731138,
+      "decodedFiles": 2
+    },
+    "cet6": {
+      "total": 5406,
+      "matched": 5094,
+      "us": 3707,
+      "gb": 1674,
+      "en": 497,
+      "missing": 88,
+      "pending": 224,
+      "uniqueFiles": 5919,
+      "bytes": 250732080,
+      "decodedFiles": 2
+    },
+    "kaoyan": {
+      "total": 4801,
+      "matched": 4586,
+      "us": 3528,
+      "gb": 1418,
+      "en": 459,
+      "missing": 40,
+      "pending": 175,
+      "uniqueFiles": 5444,
+      "bytes": 206696530,
+      "decodedFiles": 2
+    },
+    "union": {
+      "total": 6158,
+      "matched": 5791,
+      "us": 4193,
+      "gb": 1961,
+      "en": 561,
+      "missing": 110,
+      "pending": 257,
+      "uniqueFiles": 6757,
+      "bytes": 287931630,
+      "decodedFiles": 2
+    }
+  }
+}
